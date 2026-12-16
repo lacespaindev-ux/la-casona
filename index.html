@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>La Casona · Bar restaurante en Hoyo de Manzanares</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#8e1f2b;--gd:#5e121c;--cr:#f7f2e9;--ink:#2b211d;--serif:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{font:300 17px/1.65 "Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--cr);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#d9cfbf}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12}em{font-style:italic}
+a{color:inherit}
+header{position:sticky;top:0;z-index:9;background:var(--g);color:var(--cr);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 24px;height:56px;gap:12px}
+header b{font:400 24px var(--serif);white-space:nowrap}
+header nav{display:flex;gap:22px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+header nav.r{justify-content:flex-end}header a{text-decoration:none}
+.hero{position:relative;min-height:calc(100svh - 56px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:60px 20px}
+.hero img{position:absolute;inset:0;object-position:center 45%}
+.hero:after{content:"";position:absolute;inset:0;background:rgba(30,10,10,.55)}
+.hero div{position:relative;z-index:1;max-width:820px}
+.hero h1{font-size:clamp(40px,7vw,86px)}
+.hero p{margin:18px 0 30px;font-size:18px}
+.k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.btn{display:inline-block;border:1px solid currentColor;padding:13px 28px;margin:5px;text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:none;cursor:pointer}
+.btn:hover{background:var(--cr);color:var(--gd)}
+.st{display:inline-block;margin-top:26px;font-size:14px}.st i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#bbb;margin-right:8px}
+.tile{height:64px;background:url(img/azulejo.jpg) repeat-x center/64px 64px}
+.wrap{max-width:1140px;margin:auto;padding:100px 24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.two figure{height:560px}
+h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:24px;color:var(--gd)}
+p+p{margin-top:14px}
+.menu{background:var(--gd) url(img/fondo.jpg) center/cover;color:var(--cr)}.menu h2{color:var(--cr)}
+.gt{font-size:28px;margin:48px 0 18px;text-align:center}
+.dishes{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.dish{width:calc(25% - 14px);background:var(--cr);color:var(--ink)}
+.dish img{aspect-ratio:4/3;height:auto}
+.dish figcaption{font:400 20px/1.25 var(--serif);padding:14px 12px;text-align:center}
+.note{margin-top:44px}
+.band{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.band img{position:absolute;inset:0}.band:after{content:"";position:absolute;inset:0;background:rgba(30,12,8,.45)}
+.band div{position:relative;z-index:1;padding:40px 20px}.band h2{color:#fff}
+.center{text-align:center}
+.q{display:grid;grid-template-columns:repeat(3,1fr);gap:44px;margin-top:40px}
+blockquote{font:italic 400 21px/1.5 var(--serif)}blockquote footer{font:400 13px "Work Sans",sans-serif;margin-top:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.res{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#efe7d8}
+.res figure{aspect-ratio:4/3}
+.res .pane{background:#efe7d8;padding:80px clamp(24px,5vw,80px)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 24px;margin:0 0 30px}dd{text-align:right}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;display:block}
+input,select{width:100%;border:0;border-bottom:1px solid var(--g);background:transparent;font:300 17px "Work Sans",sans-serif;padding:8px 0;border-radius:0;color:var(--ink)}
+.full{grid-column:1/-1}form .btn{color:var(--gd);margin:8px 0 0;width:100%}form .btn:hover{background:var(--g);color:#fff}
+iframe{width:100%;height:340px;border:0;display:block}
+.foot{background:var(--g);color:var(--cr);padding:60px 24px 20px;text-align:center}
+.foot .big{font:400 15.5vw/1 var(--serif);white-space:nowrap;margin-top:30px}
+.foot small{display:block;margin-top:20px;opacity:.75;font-size:12px}
+@media(max-width:820px){
+header{display:flex;justify-content:space-between;padding:0 16px}header nav.l{display:none}
+.two,.res,.q{grid-template-columns:1fr}.dish{width:calc(50% - 9px)}.two{gap:36px}.two figure{height:420px}.wrap{padding:66px 20px}
+}
+</style></head><body>
+<header><nav class="l"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#opiniones">Opiniones</a></nav><b>La Casona</b><nav class="r"><a href="#reservas">Reservar</a></nav></header>
+
+<section class="hero"><img src="img/hero.jpg" alt="Mesa con picapollo, tostones, arroz y habichuelas (imagen ilustrativa)">
+<div><p class="k">Bar restaurante · Hoyo de Manzanares</p>
+<h1>Cocina de <em>casa</em>,<br>española y latina</h1>
+<p>Menú del día, raciones y postres caseros. Con terraza.</p>
+<a class="btn" href="#reservas">Reservar mesa</a><a class="btn" href="#carta">Qué se come</a><br>
+<span class="st"><i id="dot"></i><span id="st">Martes cerrado</span></span></div></section>
+<div class="tile"></div>
+
+<section class="wrap two" id="casa">
+<figure><img src="img/equipo.jpg" alt="El equipo de La Casona junto al muro de piedra"></figure>
+<div><p class="k">La casa</p><h2>El nombre viene de <em>la casa grande</em></h2>
+<p>La familia Fernández llegó de Santo Domingo y lleva muchos años en Hoyo. En julio de 2024 abrió La Casona, con el nombre de la casa grande donde vivía toda la familia.</p>
+<p>Aquí se cocina español y latino: platos de cuchara, carnes, pescados, raciones para compartir y sabores dominicanos.</p></div></section>
+
+<section class="menu" id="carta"><div class="wrap">
+<div class="center"><p class="k">La carta</p><h2>Lo que <em>más repiten</em></h2></div>
+<h3 class="gt">Para compartir</h3><div class="dishes"><figure class="dish"><img loading="lazy" src="img/calamares.jpg" alt="Calamares (imagen ilustrativa)"><figcaption>Calamares</figcaption></figure><figure class="dish"><img loading="lazy" src="img/alitas.jpg" alt="Alitas a la barbacoa (imagen ilustrativa)"><figcaption>Alitas a la barbacoa</figcaption></figure><figure class="dish"><img loading="lazy" src="img/paella.jpg" alt="Paella (imagen ilustrativa)"><figcaption>Paella</figcaption></figure></div><h3 class="gt">De la cocina</h3><div class="dishes"><figure class="dish"><img loading="lazy" src="img/picapollo.jpg" alt="Picapollo (imagen ilustrativa)"><figcaption>Picapollo</figcaption></figure><figure class="dish"><img loading="lazy" src="img/bandera.jpg" alt="Bandera dominicana (imagen ilustrativa)"><figcaption>Bandera dominicana</figcaption></figure><figure class="dish"><img loading="lazy" src="img/piquillos.jpg" alt="Piquillos rellenos de cordero (imagen ilustrativa)"><figcaption>Piquillos rellenos de cordero</figcaption></figure><figure class="dish"><img loading="lazy" src="img/atun.jpg" alt="Atún a la riojana (imagen ilustrativa)"><figcaption>Atún a la riojana</figcaption></figure></div><h3 class="gt">Postres caseros</h3><div class="dishes"><figure class="dish"><img loading="lazy" src="img/tresleches.jpg" alt="Tres leches (imagen ilustrativa)"><figcaption>Tres leches</figcaption></figure><figure class="dish"><img loading="lazy" src="img/quesotarta.jpg" alt="Tarta de queso (imagen ilustrativa)"><figcaption>Tarta de queso</figcaption></figure><figure class="dish"><img loading="lazy" src="img/milhojas.jpg" alt="Milhojas (imagen ilustrativa)"><figcaption>Milhojas</figcaption></figure></div><p class="center note">Imágenes de platos ilustrativas. Menú entre semana y de fin de semana.<br><a class="btn" data-wa="Hola, ¿qué menú tenéis hoy?" href="#">Preguntar el menú de hoy</a></p></div></section>
+
+<section class="band"><img loading="lazy" src="img/madera.jpg" alt=""><div><h2>Pan, aceite y <em>sin prisas</em></h2><a class="btn" href="#reservas">Reservar mesa</a></div></section>
+
+<section class="wrap two">
+<div><p class="k">La terraza</p><h2>Escondida, tranquila y <em>al fresco</em></h2>
+<p>Un patio con muro de piedra y plantas, a un paso del centro. Buen sitio para reponer fuerzas después de una ruta por la sierra.</p>
+<p>Dentro hay un salón amplio para comidas en grupo.</p></div>
+<figure><img loading="lazy" src="img/terraza.jpg" alt="Terraza con muro de piedra y plantas"></figure></section>
+<div class="tile"></div>
+
+<section class="wrap center" id="opiniones"><p class="k">4,6 sobre 5 · 60 reseñas en Google</p><h2>Lo dicen <em>los clientes</em></h2>
+<div class="q">
+<blockquote>«Nos sorprendió la calidad de la comida, su elaboración y la atención del personal.»<footer>Laura Chapinal</footer></blockquote>
+<blockquote>«Comida casera y deliciosa. Pedimos raciones para compartir.»<footer>Marta Pascua</footer></blockquote>
+<blockquote>«Un sitio escondido que ha sido una gran sorpresa.»<footer>Irene Hernández</footer></blockquote></div></section>
+
+<section class="res" id="reservas"><figure><img loading="lazy" src="img/fachada.jpg" alt="Entrada y rótulo de La Casona"></figure>
+<div class="pane"><p class="k">Reservas</p><h2>Te guardamos <em>mesa</em></h2>
+<dl><dt>Lunes</dt><dd>10:30 – 2:00</dd><dt>Martes</dt><dd>Cerrado</dd><dt>Miércoles a domingo</dt><dd>10:30 – 2:00</dd></dl>
+<form id="f"><label>Nombre<input name="n" required autocomplete="name"></label><label>Personas<input name="p" type="number" min="1" max="30" value="2" required></label>
+<label>Día<input name="d" type="date" required></label><label>Hora<input name="h" type="time" value="14:30" required></label>
+<label class="full">Sitio<select name="s"><option>Terraza</option><option>Salón</option><option>Me da igual</option></select></label>
+<div class="full"><button class="btn">Pedir mesa por WhatsApp</button></div></form>
+<p style="margin-top:18px">O llama al <a href="tel:+34910182407">910 182 407</a></p></div></section>
+
+<iframe loading="lazy" title="Mapa de La Casona" src="https://www.google.com/maps?q=La+Casona,+Calle+de+la+Cruz+11,+Hoyo+de+Manzanares&output=embed"></iframe>
+<footer class="foot"><p>C. de la Cruz, 11 · 28240 Hoyo de Manzanares</p>
+<a class="btn" href="tel:+34910182407">Llamar</a><a class="btn" data-wa="Hola, quería hacer una consulta." href="#">WhatsApp</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=40.6208381,-3.9079194">Cómo llegar</a>
+<div class="big">La Casona</div><small>Propuesta de muestra para La Casona, no es la web oficial. Las imágenes de platos son ilustrativas.</small></footer>
+<script>
+const WA="34635045612",url=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=url(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+function estado(){const q=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(q.weekday),m=+q.hour*60+ +q.minute;
+// Turno de hoy desde las 10:30, o cola del de ayer hasta las 2:00 (martes cerrado)
+const open=(d!==2&&m>=630)||(m<120&&(d+6)%7!==2);
+document.getElementById("st").textContent=open?"Abierto ahora, hasta las 2:00":d===2?"Hoy martes cerrado":"Cerrado ahora, abre a las 10:30";
+document.getElementById("dot").style.background=open?"#5fd38a":"#e0a15a"}
+estado();setInterval(estado,60000);
+const f=document.getElementById("f");f.d.min=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Madrid"}).format(new Date());
+f.d.addEventListener("input",()=>f.d.setCustomValidity(new Date(f.d.value+"T12:00").getDay()===2?"Los martes está cerrado":""));
+f.addEventListener("submit",e=>{e.preventDefault();open(url(`Hola, soy ${f.n.value}. Quería reservar para ${f.p.value} el ${f.d.value.split("-").reverse().join("/")} a las ${f.h.value} (${f.s.value}).`),"_blank","noopener")});
+</script></body></html>
