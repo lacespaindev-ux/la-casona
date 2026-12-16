@@ -150,12 +150,21 @@ header nav{display:none}
 .board{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
 .stage{position:relative;top:0;max-width:250px}.stage p{font-size:20px;padding:28px 10px 10px}
 .names li button{font-size:19px;padding:10px 0}.names li img{width:46px;height:46px}}
-</style></head><body>
+</style><style id="dd-css">
+.dd{position:relative;margin-left:auto;font-family:"Work Sans",sans-serif}
+.ddb{display:flex;align-items:center;gap:9px;background:#8e1f2b;color:#f7f2e9;border:1px solid #f7f2e955;border-radius:99px;padding:11px 18px;font:500 12px "Work Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.ddb span,.ddb span:before,.ddb span:after{display:block;width:16px;height:2px;background:currentColor;position:relative}
+.ddb span:before,.ddb span:after{content:"";position:absolute;left:0}.ddb span:before{top:-5px}.ddb span:after{top:5px}
+.ddm{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#f7f2e9;border:1px solid #e3d8c6;border-radius:18px;box-shadow:0 18px 40px #0005;padding:8px;z-index:60}
+.ddm[hidden]{display:none}
+.ddm a{display:block;padding:13px 16px;border-radius:12px;color:#2b211d;font-size:15px;letter-spacing:0;text-transform:none;text-decoration:none;text-align:left}
+.ddm a:hover,.ddm a:focus-visible{background:#8e1f2b;color:#f7f2e9}
+/*ddnav*/#top nav{display:none}</style></head><body>
 <div class="intro" aria-hidden="true"><svg viewBox="0 0 110 96"><path pathLength="1" d="M6 46L55 8l49 38M18 38v50h74V38M45 88V66a10 10 0 0 1 20 0v22M28 52h11v11H28zM71 52h11v11H71zM78 26V13h10v21"/></svg><p>Pasa, estás <em>en tu casa.</em></p></div>
 <script>try{if(sessionStorage.getItem('casonaIntro'))document.body.classList.add('no-intro');else sessionStorage.setItem('casonaIntro','1')}catch(e){}</script>
 <header id="top"><a class="logo" href="#inicio">La Casona<small>Bar restaurante · Hoyo</small></a>
 <nav><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#postres">Postres</a><a href="#opiniones">Opiniones</a></nav>
-<a class="pill" href="#reservas">Reservar</a></header>
+<div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="ddm"><span></span>Menú</button><div class="ddm" id="ddm" hidden><a href="#inicio">Inicio</a><a href="#casa">La casa</a><a href="carta.html">Carta completa</a><a href="#postres">Postres</a><a href="#opiniones">Opiniones</a><a href="#reservas">Reservar mesa</a></div></div></header>
 
 <section class="hero" id="inicio"><img src="img/hero.jpg" alt="Mesa con picapollo, tostones, arroz y habichuelas (imagen ilustrativa)">
 <div class="info">
@@ -223,4 +232,14 @@ function pick(b){document.querySelectorAll(".names li button").forEach(x=>x.clas
 document.querySelectorAll(".names li button").forEach(b=>{b.onclick=()=>pick(b);b.onmouseenter=()=>pick(b)});pick(document.querySelector(".names li button"));
 document.querySelectorAll("[data-t]").forEach(t=>t.onclick=()=>{document.querySelectorAll("[data-t]").forEach(x=>x.setAttribute("aria-selected",x===t));document.querySelectorAll("[data-p]").forEach(u=>u.hidden=u.dataset.p!==t.dataset.t);pick(document.querySelector('[data-p="'+t.dataset.t+'"] button'))});
 document.querySelectorAll(".slab").forEach(b=>{const on=()=>document.querySelectorAll(".slab").forEach(x=>x.classList.toggle("on",x===b));b.onclick=on;b.onmouseenter=on});
+</script><script id="dd-js">
+(()=>{const b=document.querySelector(".ddb"),m=document.getElementById("ddm");let y=0;
+const set=o=>{m.hidden=!o;b.setAttribute("aria-expanded",o);y=scrollY};
+b.addEventListener("click",()=>set(m.hidden));
+document.addEventListener("pointerdown",e=>{if(!m.hidden&&!e.target.closest(".dd"))set(false)});
+m.addEventListener("click",e=>{if(e.target.closest("a"))set(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){set(false);b.focus()}});
+addEventListener("scroll",()=>{if(!m.hidden&&Math.abs(scrollY-y)>40)set(false)},{passive:true});
+addEventListener("pageshow",()=>set(false));
+})();
 </script></body></html>

@@ -4,16 +4,16 @@
 :root{--g:#8e1f2b;--cr:#f7f2e9;--ink:#2b211d;--m:#75685f;--serif:"Playfair Display",Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--cr);color:var(--ink);font:300 15px/1.5 "Work Sans",sans-serif}
 a{color:inherit;text-decoration:none}
-.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--g);color:var(--cr)}
+.top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:var(--g);color:var(--cr)}
 .top .logo{font:italic 26px var(--serif)}.top .back{border:1px solid #f7f2e988;border-radius:99px;padding:8px 16px;font-size:13px}
 header.h{background:var(--g) url(img/fondo.jpg);background-blend-mode:multiply;color:var(--cr);text-align:center;padding:34px 18px 38px}
 header.h h1{font:400 46px var(--serif)}header.h h1 em{font-style:italic}
 .note{max-width:700px;margin:18px auto 0;padding:12px 16px;border:1px dashed var(--g);border-radius:12px;font-size:13px;color:var(--g);text-align:center}
 .note.w{margin:18px 16px 0}@media(min-width:740px){.note.w{margin:18px auto 0}}
-nav{position:sticky;top:0;z-index:5;background:var(--cr);border-bottom:1px solid #e3d8c6;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;scrollbar-width:none;margin-top:16px}
+nav{position:sticky;top:66px;z-index:5;background:var(--cr);border-bottom:1px solid #e3d8c6;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;scrollbar-width:none;margin-top:16px}
 nav a{flex:none;padding:7px 14px;border:1px solid #d9ccb8;border-radius:99px;font-size:13px}nav a.on{background:var(--g);border-color:var(--g);color:var(--cr)}
 @media(min-width:900px){nav{justify-content:center}}
-main{max-width:700px;margin:auto;padding:0 18px 30px}section{scroll-margin-top:62px;padding-top:34px}
+main{max-width:700px;margin:auto;padding:0 18px 30px}section{scroll-margin-top:128px;padding-top:34px}
 h2{font:400 28px var(--serif);color:var(--g);text-align:center;margin-bottom:8px}
 li{list-style:none;display:flex;gap:12px;padding:13px 0;border-bottom:1px solid #e8dfd0}li>div{flex:1;min-width:0}
 li img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
@@ -22,8 +22,17 @@ li p{font-size:13.5px;color:var(--m)}li p.al{font-size:11px;letter-spacing:.04em
 .menudia{margin-top:30px;background:var(--g);color:var(--cr);border-radius:18px;padding:22px;text-align:center}.menudia b{display:block;font:400 26px var(--serif)}
 footer{text-align:center;padding:26px 18px 46px;font-size:12.5px;color:var(--m)}
 .btn{display:inline-block;margin:14px 4px 0;padding:12px 24px;background:var(--g);color:var(--cr);border-radius:99px;font-size:13px}
+</style><style id="dd-css">
+.dd{position:relative;margin-left:auto;font-family:"Work Sans",sans-serif}
+.ddb{display:flex;align-items:center;gap:9px;background:#8e1f2b;color:#f7f2e9;border:1px solid #f7f2e955;border-radius:99px;padding:11px 18px;font:500 12px "Work Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.ddb span,.ddb span:before,.ddb span:after{display:block;width:16px;height:2px;background:currentColor;position:relative}
+.ddb span:before,.ddb span:after{content:"";position:absolute;left:0}.ddb span:before{top:-5px}.ddb span:after{top:5px}
+.ddm{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#f7f2e9;border:1px solid #e3d8c6;border-radius:18px;box-shadow:0 18px 40px #0005;padding:8px;z-index:60}
+.ddm[hidden]{display:none}
+.ddm a{display:block;padding:13px 16px;border-radius:12px;color:#2b211d;font-size:15px;letter-spacing:0;text-transform:none;text-decoration:none;text-align:left}
+.ddm a:hover,.ddm a:focus-visible{background:#8e1f2b;color:#f7f2e9}
 </style></head><body>
-<div class="top"><a class="logo" href="index.html">La Casona</a><a class="back" href="index.html">← Volver</a></div>
+<div class="top"><a class="logo" href="index.html">La Casona</a><div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="ddm"><span></span>Menú</button><div class="ddm" id="ddm" hidden><a href="index.html#inicio">Inicio</a><a href="index.html#casa">La casa</a><a href="carta.html">Carta completa</a><a href="index.html#postres">Postres</a><a href="index.html#opiniones">Opiniones</a><a href="index.html#reservas">Reservar mesa</a></div></div></div>
 <header class="h"><h1>Nuestra <em>carta</em></h1><p>Cocina española y dominicana</p></header>
 <p class="note w"><b>Carta de muestra.</b> Algunos platos, los precios de los platos y los alérgenos son inventados. No la uséis para pedir ni para descartar alérgenos.</p>
 <nav><a href="#raciones">Raciones</a><a href="#entrantes">Entrantes</a><a href="#cocina">Cocina</a><a href="#bocadillos">Bocadillos</a><a href="#postres">Postres</a><a href="#bebidas">Bebidas</a><a href="#cervezas">Cervezas</a><a href="#vinos">Vinos</a><a href="#copas">Cafés y copas</a></nav>
@@ -34,7 +43,17 @@ footer{text-align:center;padding:26px 18px 46px;font-size:12.5px;color:var(--m)}
 <footer>IVA incluido · Si tienes alguna alergia o intolerancia, pregunta al personal antes de pedir.<br><a class="btn" href="index.html#reservas">Reservar mesa</a><p style="margin-top:18px">Propuesta de muestra para La Casona, no es la web oficial. Imágenes ilustrativas.</p></footer>
 <script>
 const as=[...document.querySelectorAll("nav a")],nv=document.querySelector("nav");
-function spy(){let id="raciones";document.querySelectorAll("main section").forEach(s=>{if(s.getBoundingClientRect().top<120)id=s.id});
+function spy(){let id="raciones";document.querySelectorAll("main section").forEach(s=>{if(s.getBoundingClientRect().top<190)id=s.id});
 as.forEach(a=>{const on=a.hash==="#"+id;if(on&&!a.classList.contains("on"))nv.scrollTo({left:a.offsetLeft-nv.clientWidth/2+a.offsetWidth/2,behavior:"smooth"});a.classList.toggle("on",on)})}
 addEventListener("scroll",spy,{passive:true});spy();
+</script><script id="dd-js">
+(()=>{const b=document.querySelector(".ddb"),m=document.getElementById("ddm");let y=0;
+const set=o=>{m.hidden=!o;b.setAttribute("aria-expanded",o);y=scrollY};
+b.addEventListener("click",()=>set(m.hidden));
+document.addEventListener("pointerdown",e=>{if(!m.hidden&&!e.target.closest(".dd"))set(false)});
+m.addEventListener("click",e=>{if(e.target.closest("a"))set(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){set(false);b.focus()}});
+addEventListener("scroll",()=>{if(!m.hidden&&Math.abs(scrollY-y)>40)set(false)},{passive:true});
+addEventListener("pageshow",()=>set(false));
+})();
 </script></body></html>
