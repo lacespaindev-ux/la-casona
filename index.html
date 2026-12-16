@@ -61,7 +61,19 @@ iframe{width:100%;height:340px;border:0;display:block}
 header{display:flex;justify-content:space-between;padding:0 16px}header nav.l{display:none}
 .two,.res,.q{grid-template-columns:1fr}.dish{width:calc(50% - 9px)}.two{gap:36px}.two figure{height:420px}.wrap{padding:66px 20px}
 }
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:22px;background:var(--gd) url(img/fondo.jpg) center/cover;color:var(--cr);text-align:center;padding:24px;animation:intro-out .6s ease 2s forwards}
+.intro svg{width:104px;height:92px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.intro path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.1s ease .1s forwards}
+.intro p{font:400 clamp(30px,5vw,46px)/1.1 var(--serif);opacity:0;animation:up .7s ease .7s forwards}
+.intro em{display:block;color:#d9b9a8}
+.no-intro .intro{display:none}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes intro-out{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
 </style></head><body>
+<div class="intro" aria-hidden="true"><svg viewBox="0 0 110 96"><path pathLength="1" d="M6 46L55 8l49 38M18 38v50h74V38M45 88V66a10 10 0 0 1 20 0v22M28 52h11v11H28zM71 52h11v11H71zM78 26V13h10v21"/></svg><p>Pasa, estás <em>en tu casa.</em></p></div>
+<script>try{if(sessionStorage.getItem('casonaIntro'))document.body.classList.add('no-intro');else sessionStorage.setItem('casonaIntro','1')}catch(e){}</script>
 <header><nav class="l"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#opiniones">Opiniones</a></nav><b>La Casona</b><nav class="r"><a href="#reservas">Reservar</a></nav></header>
 
 <section class="hero"><img src="img/hero.jpg" alt="Mesa con picapollo, tostones, arroz y habichuelas (imagen ilustrativa)">
